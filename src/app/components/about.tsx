@@ -1,6 +1,7 @@
 import Image from "next/image";
 import aboutPhoto from "@/app/images/about.jpg";
 import Section from "@/app/components/section";
+import { efSetLink } from "@/app/data/education";
 import { useLanguage } from "@/app/i18n/language";
 
 const About = () => {
@@ -34,7 +35,15 @@ const About = () => {
           <p className="mt-6 text-base text-gray-600 dark:text-gray-300">{t.about.factsIntro}</p>
           <ul className="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-2 list-disc ps-5 text-base text-gray-600 dark:text-gray-300 marker:text-teal-500">
             {t.about.facts.map((fact) => (
-              <li key={fact}>{fact}</li>
+              <li key={fact}>
+                {fact.includes("EF SET") ? (
+                  <a href={efSetLink} target="_blank" rel="noopener noreferrer" className="font-medium text-teal-700 dark:text-teal-400 underline underline-offset-4 hover:text-teal-900 dark:hover:text-teal-300">
+                    {fact}
+                  </a>
+                ) : (
+                  fact
+                )}
+              </li>
             ))}
           </ul>
 

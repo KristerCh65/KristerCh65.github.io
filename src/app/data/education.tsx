@@ -12,12 +12,16 @@ export type CertificationItem = {
   // Official certificate names, shown as issued in both languages
   name: string;
   issuer: string;
+  // Public verification page, when there is one
+  link?: string;
 };
 
 export type LanguageItem = {
   name: Text;
   level: Text;
 };
+
+export const efSetLink = "https://cert.efset.org/9Yg6rh";
 
 export const educationData: EducationItem[] = [
   {
@@ -35,7 +39,7 @@ export const educationData: EducationItem[] = [
 ];
 
 export const certificationData: CertificationItem[] = [
-  { id: 1, name: "EF SET English Certificate — C1 Advanced", issuer: "EF SET" },
+  { id: 1, name: "EF SET English Certificate — C1 Advanced", issuer: "EF SET", link: efSetLink },
   { id: 2, name: "Micro-Certification - Predictive Intelligence", issuer: "ServiceNow" },
   { id: 3, name: "Micro-Certification - Configure the CMDB", issuer: "ServiceNow" },
   { id: 4, name: "Machine Learning Pipelines with Azure ML Studio", issuer: "Coursera" },

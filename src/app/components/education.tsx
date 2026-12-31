@@ -27,7 +27,15 @@ const Education = () => {
               <path strokeLinecap="round" strokeLinejoin="round" d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM8.2 13.9 7 22l5-3 5 3-1.2-8.1" />
             </svg>
             <div>
-              <p className="text-sm font-semibold text-gray-900 dark:text-white">{certification.name}</p>
+              <p className="text-sm font-semibold text-gray-900 dark:text-white">
+                {certification.link ? (
+                  <a href={certification.link} target="_blank" rel="noopener noreferrer" className="text-teal-700 dark:text-teal-400 underline underline-offset-4 hover:text-teal-900 dark:hover:text-teal-300">
+                    {certification.name}
+                  </a>
+                ) : (
+                  certification.name
+                )}
+              </p>
               <p className="text-sm text-gray-500 dark:text-gray-400">{certification.issuer}</p>
             </div>
           </li>
