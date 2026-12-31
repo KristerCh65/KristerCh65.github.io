@@ -49,6 +49,7 @@ export const certificationData: CertificationItem[] = [
   { id: 3, name: "Micro-Certification - Configure the CMDB", issuer: "ServiceNow", link: serviceNowLink },
   { id: 4, name: "Machine Learning Pipelines with Azure ML Studio", issuer: "Coursera", link: "https://www.coursera.org/account/accomplishments/verify/C6TF87UUJ4VB" },
   { id: 5, name: "Foundations of User Experience (UX) Design", issuer: "Google", link: "https://www.coursera.org/account/accomplishments/verify/2QTDMDBNR5LL" },
+  { id: 14, name: "Introduction to Front-End Development", issuer: "Meta", link: "https://www.coursera.org/account/accomplishments/verify/Y6H7AVJWWKKY" },
   { id: 6, name: "Seguridad Informática: Defensa contra las artes oscuras digitales", issuer: "Google", link: "https://www.coursera.org/account/accomplishments/verify/6NV5M6BMPREB" },
   { id: 7, name: "Cybersecurity Essentials", issuer: "Cisco Networking Academy", link: "https://www.credly.com/badges/67aa7939-a794-4362-8be2-5492162fb8b6" },
   { id: 8, name: "Introduction to Cybersecurity", issuer: "Cisco Networking Academy", link: "https://www.credly.com/badges/2a3796dd-a958-4c00-a0c3-ba8fc7f9a6ae" },
