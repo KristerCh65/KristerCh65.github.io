@@ -6,6 +6,7 @@ import carentellImg from "@/app/images/carentell.jpg";
 import nortravelImg from "@/app/images/nortravel.jpg";
 import facturacionImg from "@/app/images/facturacion.jpg";
 import angularTodoImg from "@/app/images/angular-todo.jpg";
+import pizzasListsImg from "@/app/images/pizzas-lists.jpg";
 
 export type Project = {
   id: number;
@@ -86,5 +87,17 @@ export const projectData: Project[] = [
     technologies: ["Angular", "TypeScript", "Bootstrap", "Firebase"],
     gitHubLink: "https://github.com/KristerCh65/angular-ToDo",
     previewLink: "https://kristerch65.github.io/angular-ToDo/",
+  },
+  {
+    id: 7,
+    title: "PizzasLists",
+    description: {
+      en: "ASP.NET Core web API with SQLite to manage a pizzeria menu: list, search, add, edit and delete pizzas. Includes validation, Swagger, automated tests and a web screen. The live demo stores changes only in your browser.",
+      es: "API web en ASP.NET Core con SQLite para manejar la carta de una pizzería: listar, buscar, agregar, editar y borrar pizzas. Incluye validaciones, Swagger, pruebas automáticas y una pantalla web. La demo guarda los cambios solo en tu navegador.",
+    },
+    image: pizzasListsImg,
+    technologies: ["C#", ".NET 10", "Entity Framework Core", "SQLite"],
+    gitHubLink: "https://github.com/KristerCh65/PizzasLists",
+    previewLink: "https://kristerch65.github.io/PizzasLists/",
   },
 ];
