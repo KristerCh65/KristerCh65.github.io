@@ -5,6 +5,7 @@ import moviesSearchImg from "@/app/images/movies-search.jpg";
 import carentellImg from "@/app/images/carentell.jpg";
 import nortravelImg from "@/app/images/nortravel.jpg";
 import facturacionImg from "@/app/images/facturacion.jpg";
+import angularTodoImg from "@/app/images/angular-todo.jpg";
 
 export type Project = {
   id: number;
@@ -73,5 +74,17 @@ export const projectData: Project[] = [
     image: facturacionImg,
     technologies: ["PHP", "MySQL", "JavaScript", "jQuery"],
     gitHubLink: "https://github.com/KristerCh65/facturacion",
+  },
+  {
+    id: 6,
+    title: "Angular ToDo",
+    description: {
+      en: "Task list built with Angular to create, edit, complete and delete tasks. The code includes a Cloud Firestore version; the live demo stores tasks only in your browser.",
+      es: "Lista de tareas hecha en Angular para crear, editar, completar y borrar tareas. El código incluye una versión con Cloud Firestore; la demo guarda las tareas solo en tu navegador.",
+    },
+    image: angularTodoImg,
+    technologies: ["Angular", "TypeScript", "Bootstrap", "Firebase"],
+    gitHubLink: "https://github.com/KristerCh65/angular-ToDo",
+    previewLink: "https://kristerch65.github.io/angular-ToDo/",
   },
 ];
