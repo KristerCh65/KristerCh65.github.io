@@ -3,6 +3,7 @@ import { Text } from "@/app/i18n/language";
 import intesaImg from "@/app/images/intesa.jpg";
 import moviesSearchImg from "@/app/images/movies-search.jpg";
 import carentellImg from "@/app/images/carentell.jpg";
+import nortravelImg from "@/app/images/nortravel.jpg";
 
 export type Project = {
   id: number;
@@ -48,5 +49,16 @@ export const projectData: Project[] = [
     },
     image: carentellImg,
     technologies: ["Angular", "TypeScript", "Bootstrap", "JWT"],
+  },
+  {
+    id: 4,
+    title: "Nortravel",
+    description: {
+      en: "University group project from 2016: prototype website for a fictional transport company, with pages for its mission, vision, fleet and ticket booking. Visual prototype only, it does not process bookings.",
+      es: "Trabajo universitario en grupo de 2016: prototipo de sitio web para una empresa de transporte ficticia, con páginas de misión, visión, unidades y reserva de boletos. Es solo un prototipo visual, no procesa reservas.",
+    },
+    image: nortravelImg,
+    technologies: ["HTML", "PHP", "MySQL"],
+    previewLink: "https://kristerch65.github.io/nortravel/index.html",
   },
 ];
