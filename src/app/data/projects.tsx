@@ -7,6 +7,7 @@ import nortravelImg from "@/app/images/nortravel.jpg";
 import facturacionImg from "@/app/images/facturacion.jpg";
 import angularTodoImg from "@/app/images/angular-todo.jpg";
 import pizzasListsImg from "@/app/images/pizzas-lists.jpg";
+import sistemaCalzadoImg from "@/app/images/sistema-calzado.jpg";
 
 export type Project = {
   id: number;
@@ -99,5 +100,16 @@ export const projectData: Project[] = [
     technologies: ["C#", ".NET 10", "Entity Framework Core", "SQLite"],
     gitHubLink: "https://github.com/KristerCh65/PizzasLists",
     previewLink: "https://kristerch65.github.io/PizzasLists/",
+  },
+  {
+    id: 8,
+    title: "Sistema de Calzado",
+    description: {
+      en: "C++ console program for a shoe store that manages customers, employees, locations, footwear and jobs. Uses a hand-written doubly linked list with templates, stores data in text files and has automated tests on Windows and Linux.",
+      es: "Programa de consola en C++ para una zapatería que maneja clientes, empleados, ubicaciones, calzado y procesos. Usa una lista doblemente enlazada hecha a mano con plantillas, guarda en archivos de texto y tiene pruebas automáticas en Windows y Linux.",
+    },
+    image: sistemaCalzadoImg,
+    technologies: ["C++17", "CMake", "GitHub Actions"],
+    gitHubLink: "https://github.com/KristerCh65/sistema-calzado",
   },
 ];
