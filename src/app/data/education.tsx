@@ -42,6 +42,9 @@ export const educationData: EducationItem[] = [
 
 export const certificationData: CertificationItem[] = [
   { id: 1, name: "EF SET English Certificate — C1 Advanced", issuer: "EF SET", link: efSetLink },
+  { id: 11, name: "Certified Implementation Specialist – IT Service Management", issuer: "ServiceNow · 2023", link: serviceNowLink },
+  { id: 12, name: "Certified Implementation Specialist – Customer Service Management", issuer: "ServiceNow · 2023", link: serviceNowLink },
+  { id: 13, name: "ServiceNow Certified System Administrator", issuer: "ServiceNow · 2023", link: serviceNowLink },
   { id: 2, name: "Micro-Certification - Predictive Intelligence", issuer: "ServiceNow", link: serviceNowLink },
   { id: 3, name: "Micro-Certification - Configure the CMDB", issuer: "ServiceNow", link: serviceNowLink },
   { id: 4, name: "Machine Learning Pipelines with Azure ML Studio", issuer: "Coursera", link: "https://www.coursera.org/account/accomplishments/verify/C6TF87UUJ4VB" },
