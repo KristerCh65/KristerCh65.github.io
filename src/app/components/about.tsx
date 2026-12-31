@@ -1,8 +1,15 @@
 import Image from "next/image";
 import aboutPhoto from "@/app/images/about.jpg";
 import Section from "@/app/components/section";
-import { efSetLink } from "@/app/data/education";
+import { efSetLink, serviceNowLink } from "@/app/data/education";
 import { useLanguage } from "@/app/i18n/language";
+
+// Facts that can be checked on a public page
+const factLink = (fact: string) => {
+  if (fact.includes("EF SET")) return efSetLink;
+  if (fact.includes("ServiceNow")) return serviceNowLink;
+  return undefined;
+};
 
 const About = () => {
   const { t } = useLanguage();
@@ -36,8 +43,8 @@ const About = () => {
           <ul className="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-2 list-disc ps-5 text-base text-gray-600 dark:text-gray-300 marker:text-teal-500">
             {t.about.facts.map((fact) => (
               <li key={fact}>
-                {fact.includes("EF SET") ? (
-                  <a href={efSetLink} target="_blank" rel="noopener noreferrer" className="font-medium text-teal-700 dark:text-teal-400 underline underline-offset-4 hover:text-teal-900 dark:hover:text-teal-300">
+                {factLink(fact) ? (
+                  <a href={factLink(fact)} target="_blank" rel="noopener noreferrer" className="font-medium text-teal-700 dark:text-teal-400 underline underline-offset-4 hover:text-teal-900 dark:hover:text-teal-300">
                     {fact}
                   </a>
                 ) : (

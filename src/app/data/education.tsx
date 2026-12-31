@@ -22,6 +22,8 @@ export type LanguageItem = {
 };
 
 export const efSetLink = "https://cert.efset.org/9Yg6rh";
+export const serviceNowLink = "https://nowlearning.servicenow.com/lxp?id=nl_public&user=kristermun686745";
+export const credlyLink = "https://www.credly.com/users/krister-munguia/badges";
 
 export const educationData: EducationItem[] = [
   {
@@ -40,8 +42,8 @@ export const educationData: EducationItem[] = [
 
 export const certificationData: CertificationItem[] = [
   { id: 1, name: "EF SET English Certificate — C1 Advanced", issuer: "EF SET", link: efSetLink },
-  { id: 2, name: "Micro-Certification - Predictive Intelligence", issuer: "ServiceNow" },
-  { id: 3, name: "Micro-Certification - Configure the CMDB", issuer: "ServiceNow" },
+  { id: 2, name: "Micro-Certification - Predictive Intelligence", issuer: "ServiceNow", link: serviceNowLink },
+  { id: 3, name: "Micro-Certification - Configure the CMDB", issuer: "ServiceNow", link: serviceNowLink },
   { id: 4, name: "Machine Learning Pipelines with Azure ML Studio", issuer: "Coursera" },
   { id: 5, name: "Foundations of User Experience (UX) Design", issuer: "Google" },
   { id: 6, name: "Seguridad Informática: Defensa contra las artes oscuras digitales", issuer: "Google" },

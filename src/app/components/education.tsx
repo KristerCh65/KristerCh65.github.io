@@ -1,5 +1,5 @@
 import Section from "@/app/components/section";
-import { certificationData, educationData, languageData } from "@/app/data/education";
+import { certificationData, credlyLink, educationData, languageData } from "@/app/data/education";
 import { useLanguage } from "@/app/i18n/language";
 
 const cardClass = "rounded-xl bg-white dark:bg-gray-800 shadow-md";
@@ -41,6 +41,11 @@ const Education = () => {
           </li>
         ))}
       </ul>
+      <p className="mt-4 text-sm">
+        <a href={credlyLink} target="_blank" rel="noopener noreferrer" className="font-medium text-teal-700 dark:text-teal-400 underline underline-offset-4 hover:text-teal-900 dark:hover:text-teal-300">
+          {t.education.moreBadges}
+        </a>
+      </p>
 
       <h3 className="text-lg font-semibold text-gray-900 dark:text-white mt-12 mb-4">{t.education.languages}</h3>
       <ul className="flex flex-wrap gap-3">

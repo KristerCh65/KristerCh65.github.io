@@ -62,6 +62,7 @@ const en = {
     label: "Education",
     subtitle: "My studies, certifications and languages:",
     certifications: "Certifications",
+    moreBadges: "See all my badges on Credly",
     languages: "Languages",
   },
   contact: {
@@ -146,6 +147,7 @@ const es: typeof en = {
     label: "Educación",
     subtitle: "Mis estudios, certificaciones e idiomas:",
     certifications: "Certificaciones",
+    moreBadges: "Ver todas mis insignias en Credly",
     languages: "Idiomas",
   },
   contact: {
