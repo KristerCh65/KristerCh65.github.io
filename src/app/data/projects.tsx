@@ -4,6 +4,7 @@ import intesaImg from "@/app/images/intesa.jpg";
 import moviesSearchImg from "@/app/images/movies-search.jpg";
 import carentellImg from "@/app/images/carentell.jpg";
 import nortravelImg from "@/app/images/nortravel.jpg";
+import facturacionImg from "@/app/images/facturacion.jpg";
 
 export type Project = {
   id: number;
@@ -54,11 +55,23 @@ export const projectData: Project[] = [
     id: 4,
     title: "Nortravel",
     description: {
-      en: "University group project from 2016: prototype website for a fictional transport company, with pages for its mission, vision, fleet and ticket booking. Visual prototype only, it does not process bookings.",
-      es: "Trabajo universitario en grupo de 2016: prototipo de sitio web para una empresa de transporte ficticia, con páginas de misión, visión, unidades y reserva de boletos. Es solo un prototipo visual, no procesa reservas.",
+      en: "High school project from 2016: prototype website for a fictional transport company, with pages for its mission, vision, fleet and ticket booking. Visual prototype only, it does not process bookings.",
+      es: "Proyecto del colegio de 2016: prototipo de sitio web para una empresa de transporte ficticia, con páginas de misión, visión, unidades y reserva de boletos. Es solo un prototipo visual, no procesa reservas.",
     },
     image: nortravelImg,
     technologies: ["HTML", "PHP", "MySQL"],
+    gitHubLink: "https://github.com/KristerCh65/nortravel",
     previewLink: "https://kristerch65.github.io/nortravel/index.html",
+  },
+  {
+    id: 5,
+    title: "Facturación",
+    description: {
+      en: "High school project from 2016-2017: PHP and MySQL invoicing system to manage customers, products, salespeople and users, issue invoices with tax and check sales reports. Updated to PHP 8 with prepared statements and hashed passwords.",
+      es: "Proyecto del colegio de 2016-2017: sistema de facturación en PHP y MySQL para manejar clientes, productos, vendedores y usuarios, emitir facturas con impuesto y consultar reportes de ventas. Actualizado a PHP 8 con consultas preparadas y contraseñas cifradas.",
+    },
+    image: facturacionImg,
+    technologies: ["PHP", "MySQL", "JavaScript", "jQuery"],
+    gitHubLink: "https://github.com/KristerCh65/facturacion",
   },
 ];
