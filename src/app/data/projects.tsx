@@ -8,6 +8,7 @@ import facturacionImg from "@/app/images/facturacion.jpg";
 import angularTodoImg from "@/app/images/angular-todo.jpg";
 import pizzasListsImg from "@/app/images/pizzas-lists.jpg";
 import sistemaCalzadoImg from "@/app/images/sistema-calzado.jpg";
+import proyectoTbdImg from "@/app/images/proyecto-tbd.jpg";
 
 export type Project = {
   id: number;
@@ -111,5 +112,16 @@ export const projectData: Project[] = [
     image: sistemaCalzadoImg,
     technologies: ["C++17", "CMake", "GitHub Actions"],
     gitHubLink: "https://github.com/KristerCh65/sistema-calzado",
+  },
+  {
+    id: 9,
+    title: "Tienda de Ropa",
+    description: {
+      en: "Laravel system to run a clothing store: customers, products, inventory, services, users and purchase orders with discounts that update stock automatically. Started as a university database project in 2019 and completed in 2026 with Laravel 13 and automated tests on MySQL and SQLite.",
+      es: "Sistema en Laravel para manejar una tienda de ropa: clientes, artículos, inventario, servicios, usuarios y órdenes de compra con descuento que actualizan las existencias. Empezó como proyecto universitario de bases de datos en 2019 y se completó en 2026 con Laravel 13 y pruebas automáticas en MySQL y SQLite.",
+    },
+    image: proyectoTbdImg,
+    technologies: ["PHP", "Laravel", "MySQL", "Bootstrap"],
+    gitHubLink: "https://github.com/KristerCh65/ProyectoTBD",
   },
 ];
