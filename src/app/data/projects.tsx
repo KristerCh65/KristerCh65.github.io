@@ -9,6 +9,7 @@ import angularTodoImg from "@/app/images/angular-todo.jpg";
 import pizzasListsImg from "@/app/images/pizzas-lists.jpg";
 import sistemaCalzadoImg from "@/app/images/sistema-calzado.jpg";
 import proyectoTbdImg from "@/app/images/proyecto-tbd.jpg";
+import mdbsImg from "@/app/images/mdbs.jpg";
 
 export type Project = {
   id: number;
@@ -123,5 +124,16 @@ export const projectData: Project[] = [
     image: proyectoTbdImg,
     technologies: ["PHP", "Laravel", "MySQL", "Bootstrap"],
     gitHubLink: "https://github.com/KristerCh65/ProyectoTBD",
+  },
+  {
+    id: 10,
+    title: "MDBS",
+    description: {
+      en: "Web database manager for MySQL and SQL Server: browse tables and data, design tables and relationships without writing SQL, and run queries. Started as a university project in 2020 and completed in 2026 in PHP, with automated tests on both database engines.",
+      es: "Gestor web de bases de datos para MySQL y SQL Server: permite ver tablas y datos, diseñar tablas y relaciones sin escribir SQL y ejecutar consultas. Empezó como proyecto universitario en 2020 y se completó en 2026 en PHP, con pruebas automáticas en los dos motores.",
+    },
+    image: mdbsImg,
+    technologies: ["PHP", "MySQL", "SQL Server", "JavaScript"],
+    gitHubLink: "https://github.com/KristerCh65/ProyectoTBD2020",
   },
 ];
